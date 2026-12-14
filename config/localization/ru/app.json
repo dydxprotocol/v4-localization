@@ -921,14 +921,14 @@
       "WALLET_NOT_CONNECTED": "Кошелёк не подключен",
       "FAILED_TO_SEND_MESSAGE": "Не удалось отправить сообщение: {ERROR}",
       "ENABLE_CHAT": "Включить чат",
-      "ERROR_MESSAGE_TOO_LARGE": "Ваше сообщение слишком длинное. Пожалуйста, не более 255 символов.",
+      "ERROR_MESSAGE_TOO_LARGE": "Ваше сообщение слишком длинное. Пожалуйста, не превышайте 255 символов.",
       "ERROR_MESSAGE_EMPTY": "Сообщение не может быть пустым.",
       "ERROR_MISSING_FIELD": "В сообщении отсутствуют обязательные поля.",
       "ERROR_INVALID_ADDRESS": "Неверный адрес dYdX.",
       "ERROR_INVALID_SIGNATURE": "Проверка подписи не удалась. Попробуйте еще раз.",
       "ERROR_INVALID_TIMESTAMP": "Срок действия сообщения истек. Попробуйте еще раз.",
       "ERROR_RATE_LIMIT": "Вы отправляете сообщения слишком быстро. Подождите перед повторной попыткой.",
-      "ERROR_INSUFFICIENT_VOLUME": "Чтобы начать чат, вам нужен минимум {MINIMUM_VOLUME} в объеме торговли.",
+      "ERROR_INSUFFICIENT_VOLUME": "Чтобы начать чат, вам нужен минимум {MINIMUM_VOLUME}в объеме торговли.",
       "ERROR_VALIDATION": "Не удалось отправить сообщение. Попробуйте еще раз."
     },
     "WALLETS": {
