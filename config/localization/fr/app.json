@@ -1810,7 +1810,7 @@
       "TOTAL_COST": "Coût total",
       "TOTAL_SIZE": "Taille totale",
       "TOTAL": "Total",
-      "TOTAL_ORDERS": "Nombre total d’ordres",
+      "TOTAL_ORDERS": "Total des commandes",
       "TOTAL_ORDERS_MUST_BE_WITHIN_RANGE": "Le nombre total des ordres doit être compris dans {MIN}et {MAX}",
       "TOTAL_ORDERS_TOOLTIP": "Ordres totaux : le montant des sous-ordres correspondant à votre taille totale est divisé en ({MIN} - {MAX})",
       "TRADE_CONFIRMED": "Trade confirmé",
@@ -2388,7 +2388,7 @@
       "COMPETITION_BODY_1_DEC_2025_LINK_TEXT": "Programme pilote de remboursement de pertes",
       "COMPETITION_BODY_2_DEC_2025": "Les remboursements de perte éligibles pour décembre peuvent être réclamés jusqu'au 31 janvier. Vérifier l'éligibilité {HERE_LINK}.",
       "LIQUIDATION_REBATES_HEADLINE": "Jusqu'à {REBATE_AMOUNT}en remboursements de liquidation",
-      "LIQUIDATION_REBATES_BODY": "Grâce au programme de remboursement des pertes liées aux liquidations, les traders éligibles dont les positions sur des paires de contrats perpétuels hors BTC ont été liquidées peuvent obtenir un remboursement en DYDX d’une partie de leurs pertes.",
+      "LIQUIDATION_REBATES_BODY": "Avec le programme de remboursement de liquidation, les traders éligibles liquidés sur des paires perpétuelles hors BTC ont la possibilité de gagner des remboursements dYdX sur une partie de leurs pertes.",
       "LIQUIDATION_REBATES_SUB_BODY": "Rappel de réclamer avant {LOSS_REBATES_LINK} et de vérifier l'éligibilité {CHECK_ELIGIBILITY_LINK}.",
       "LOSS_REBATES": "Remboursements de perte",
       "LIQUIDATION_LOSSES": "Pertes de liquidation",
@@ -2416,17 +2416,17 @@
       "MONTH_COUNTDOWN": "Compte à rebours du {MONTH}mois"
     },
     "BONK_PNL_REWARDS": {
-      "BONK_TOP_TRADERS": "Meilleurs traders",
+      "BONK_TOP_TRADERS": "Les meilleurs traders",
       "BONK_PNL_REWARDS_HEADLINE": "{COMPETITION_NAME} Concurrence de trading",
       "BONK_PNL_REWARDS_BODY": "Tradez vos pièces préférées contre votre part de {REWARD_AMOUNT} en récompenses. BTC et BONK sont entièrement sans frais tout {MONTH}.",
       "BONK_PNL_REWARDS_BODY_2": "Consultez le classement pour les classements en direct et les niveaux de prix complets",
       "BONK_PNL_REWARDS_RULES": "Règles",
       "BONK_PNL_REWARDS_RULE_1": "Simple ; le PNL le plus élevé sur BONKtrade pour le mois de {MONTH}",
-      "BONK_PNL_REWARDS_RULE_2": "Seules les positions ouvertes entre et seront prises {MONTH_FIRST}en {MONTH_LAST}compte",
+      "BONK_PNL_REWARDS_RULE_2": "Seuls les trades ouverts à partir de {MONTH_FIRST}à {MONTH_LAST}compteront",
       "BONK_PNL_REWARDS_RULE_3": "Les meilleurs {LEADERBOARD_SIZE}traders sont payés, la 1ère place gagne {TOP_PRIZE_AMOUNT}",
       "BONK_PNL_REWARDS_COMPETITION_NAME": {
         "BONK_PNL_COMPETITION_NAME_FEBRUARY": "BONKuary",
-        "BONK_PNL_COMPETITION_NAME_MARCH": "March BONKness"
+        "BONK_PNL_COMPETITION_NAME_MARCH": "BONKness de mars"
       }
     },
     "EPOCH_END_MODAL": {
@@ -3031,7 +3031,7 @@
       "WOULD_NOT_REDUCE_UNCHECK": "Votre position ne sera pas réduite avec cet ordre. Veuillez décocher Reduce-Only si vous souhaitez placer votre ordre.",
       "DURATION_TOO_SHORT": "La durée est trop courte.",
       "DURATION_TOO_LONG": "La durée est trop longue.",
-      "FREQUENCY_NOT_INTERVAL_OF_DURATION": "La durée totale doit être un multiple exact de l’intervalle choisi.",
+      "FREQUENCY_NOT_INTERVAL_OF_DURATION": "La fréquence doit diviser uniformément la durée totale.",
       "FREQUENCY_REQUIRED": "La fréquence est requise.",
       "INVALID_GOOD_TIL_MAX_90_DAYS": "Good Til dépasse le maximum de 90 jours.",
       "POSITION_LEVERAGE_OVER_MAX": "L'effet de levier de la position qui en résulterait serait supérieur à l'effet de levier maximal pour ce marché.",
