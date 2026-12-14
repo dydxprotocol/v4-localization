@@ -768,8 +768,8 @@
         "SECONDARY": "Worldcoin은 유틸리티를 제공하는 토큰이며, 사용자에게 Worldcoin 프로토콜의 방향에 대해 의견을 제시합니다."
       },
       "WTI": {
-        "PRIMARY": "서부 텍사스 중질유(WTI)는 미국 경질 저유황 원유의 기준 유종입니다.",
-        "SECONDARY": "WTI-USD 시장은 기본 오라클 공급자로 Pyth Oil Index를 사용합니다. Pyth 원유 지수는 원유 선물 거래 활동의 가중 평균으로 산출되는 복합 지수입니다. 이 지수는 원유 선물 바스켓의 롱 또는 숏 포지션을 보유할 때의 현재 가치를 반영하는 균형 가격을 추적하며, 만기가 정해진 WTI 선물 계약에 80%, 연중무휴 거래되는 무기한 선물 계약에 20%의 가중치를 할당합니다."
+        "PRIMARY": "서부 텍사스 중질유(WTI)는 미국 경질 저유황 원유의 벤치마크 등급입니다.",
+        "SECONDARY": "WTI-USD 시장은 기본 오라클 공급자로 Pyth Oil Index를 사용합니다. Pyth Oil Index는 원유 선물 거래 활동의 가중 평균으로 산출되는 복합 지수입니다. 이 지수는 원유 선물 바스켓의 롱 또는 숏 포지션 보유의 현재 가치를 반영하는 균형 가격을 추적하며, 고정 기간 WTI 선물 계약에 80%, 연중무휴 거래되는 무기한 선물 계약에 20%의 가중치를 할당합니다."
       },
       "XLM": {
         "PRIMARY": "Stellar는 자금을 저장 및 이동하기 위한 공개 네트워크입니다.",
@@ -1857,7 +1857,7 @@
       "OPEN_SHORT": "오픈 숏",
       "CLOSE_LONG": "장기 종료",
       "CLOSE_SHORT": "숏 포지션 종료",
-      "PARTIAL_CLOSE_LONG": "롱 포지션 일부 종료",
+      "PARTIAL_CLOSE_LONG": "롱 포지션 부분 종료",
       "PARTIAL_CLOSE_SHORT": "숏 부분 마감",
       "ADD_TO_LONG": "롱에 추가",
       "ADD_TO_SHORT": "숏에 추가"
@@ -2388,7 +2388,7 @@
       "COMPETITION_BODY_1_DEC_2025_LINK_TEXT": "손실 리베이트 파일럿 프로그램",
       "COMPETITION_BODY_2_DEC_2025": "12월에 해당하는 자격 있는 손실 리베이트는 1월 31일까지 청구할 수 있습니다. {HERE_LINK}에서 자격 요건을 확인하십시오.",
       "LIQUIDATION_REBATES_HEADLINE": "최대 {REBATE_AMOUNT}의 청산 리베이트",
-      "LIQUIDATION_REBATES_BODY": "강제 청산 리베이트 프로그램을 통해 BTC 외 무기한 선물 페어에서 강제 청산된 적격 트레이더는 손실액의 일부를 DYDX 리베이트로 돌려받을 수 있습니다.",
+      "LIQUIDATION_REBATES_BODY": "청산 리베이트 프로그램을 통해 Bitcoin (BTC) 무기한 쌍에서 청산된 자격 있는 트레이더는 손실의 일부에 대해 DYDX 리베이트를 받을 수 있습니다.",
       "LIQUIDATION_REBATES_SUB_BODY": "이전 {LOSS_REBATES_LINK} 청구와 자격 요건을 확인하도록 알림{CHECK_ELIGIBILITY_LINK}",
       "LOSS_REBATES": "손실 리베이트",
       "LIQUIDATION_LOSSES": "청산 손실",
@@ -2823,11 +2823,11 @@
       "NO_FEE_FEBRUARY_BANNER_CTA": "비트코인 및 BONK perp를 지금 바로 거래하세요"
     },
     "NO_FEE_MARCH_BANNER": {
-      "NO_FEE_MARCH_BANNER_TITLE": "3월 BTC 및 BONK 시장",
+      "NO_FEE_MARCH_BANNER_TITLE": "3월 BTC 및 BONK 시장에서",
       "NO_FEE_MARCH_BANNER_CTA": "비트코인 및 BONK perp를 지금 바로 거래하세요"
     },
     "NO_FEE_APRIL_BANNER": {
-      "NO_FEE_APRIL_BANNER_TITLE": "4월 BTC 및 BONK 시장",
+      "NO_FEE_APRIL_BANNER_TITLE": "BTC 및 BONK 시장의 4월 현황",
       "NO_FEE_APRIL_BANNER_CTA": "비트코인 및 BONK perp를 지금 바로 거래하세요"
     },
     "NO_FEE_MAY_BANNER": {
